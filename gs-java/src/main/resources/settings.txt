@@ -1,0 +1,13 @@
+JDK21
+
+# Extension
+Extension Pack for Java
+Gradle for Java
+Lombok Annotations Support for VS Code
+Spring Boot Extension Pack
+
+Python
+Pylance
+
+Code Runner // settings.json --> "code-runner.runInTerminal": true
+ESLint
